@@ -1,0 +1,1 @@
+<iframe src="https://3dwarehouse.sketchup.com/embed.html?mid=u3fd36d1c-ed23-455c-9a4a-dc53533c8eaf&width=400&height=225" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" width="400" height="225" allowfullscreen></iframe>
